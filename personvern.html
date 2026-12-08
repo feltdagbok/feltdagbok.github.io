@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Personvernerklæring — Feltdagbok</title>
+  <style>
+    body {
+      font-family: Georgia, serif;
+      max-width: 680px;
+      margin: 40px auto;
+      padding: 0 24px 60px;
+      color: #2C1810;
+      background: #FFF8EC;
+      line-height: 1.7;
+    }
+    h1 { font-size: 28px; margin-bottom: 4px; }
+    h2 { font-size: 18px; margin-top: 36px; }
+    p, li { font-size: 15px; }
+    .updated { color: #8C7B6B; font-style: italic; font-size: 14px; margin-bottom: 32px; }
+    a { color: #546B41; }
+  </style>
+</head>
+<body>
+
+<h1>Personvernerklæring</h1>
+<p class="updated">Sist oppdatert: 8. desember 2026</p>
+
+<p>
+  Feltdagbok er en app for registrering av norske planter i naturen. Denne erklæringen
+  forklarer hvilke opplysninger appen samler inn, hvordan de brukes, og dine rettigheter
+  etter personvernforordningen (GDPR).
+</p>
+
+<h2>Hvem er ansvarlig</h2>
+<p>
+  Feltdagbok er utviklet og driftet av Erik Snartland (<a href="mailto:erik.snartl@gmail.com">erik.snartl@gmail.com</a>).
+</p>
+
+<h2>Hva appen samler inn og hvorfor</h2>
+
+<p><strong>Lokalt på enheten (deles ikke)</strong></p>
+<ul>
+  <li><strong>Bilder</strong> du tar eller velger fra bildebiblioteket, for å dokumentere plantefunn. Bildene lagres kun på enheten din.</li>
+  <li><strong>GPS-koordinater</strong> der du registrerer en plante. Lagres kun lokalt i appens database (SQLite).</li>
+  <li><strong>Notater og datoer</strong> knyttet til plantefunn. Lagres kun lokalt.</li>
+</ul>
+
+<p><strong>På server (ledertavlen)</strong></p>
+<ul>
+  <li><strong>Visningsnavn</strong> du selv velger. Lagres først når du har valgt et navn.</li>
+  <li><strong>Antall registrerte planter</strong> (antall ulike arter) og hvilken forsker du viser (f.eks. «Johannes Lid»).</li>
+  <li><strong>En tilfeldig brukerkode</strong> (5 bokstaver) som du kan dele med venner for å legge til hverandre.</li>
+  <li><strong>En anonym bruker-ID</strong> som Supabase lager første gang du åpner profilsiden. Ingen personlig informasjon er knyttet til denne IDen.</li>
+</ul>
+
+<p>
+  Serverdata lagres hos <a href="https://supabase.com/privacy" target="_blank">Supabase</a>
+  i Zürich, Sveits. Sveits har tilsvarende personvernregler som EU/EØS (EU-kommisjonens
+  adekvansbeslutning), så overføringen dit er lovlig etter GDPR. Ingen e-postadresse, telefonnummer eller andre personlige opplysninger lagres.
+</p>
+
+<p>
+  Ledertavlen er åpen: visningsnavn, vennekode, antall arter og forsker kan leses av andre
+  brukere av appen, ikke bare av vennene dine. Velg derfor gjerne et kallenavn.
+</p>
+
+<h2>Rettigheter du har</h2>
+<ul>
+  <li><strong>Innsyn:</strong> Du kan når som helst be om å se hvilke opplysninger vi har om deg.</li>
+  <li><strong>Sletting:</strong> Trykk «Slett meg fra topplisten» på profilsiden for å slette navn, vennekode og antall fra serveren med en gang. Du kan også be om sletting ved å sende e-post til <a href="mailto:erik.snartl@gmail.com">erik.snartl@gmail.com</a> med din vennekode. Lokale data sletter du selv ved å avinstallere appen.</li>
+  <li><strong>Portabilitet og retting:</strong> Ta kontakt på e-postadressen over.</li>
+</ul>
+
+<h2>Deling med tredjeparter</h2>
+<p>
+  Vi selger ikke og deler ikke opplysninger med tredjeparter, med unntak av
+  Supabase som behandler serverdata på våre vegne (databehandleravtale er inngått).
+</p>
+<p>
+  Når du bruker turkartet, henter appen data direkte fra to åpne tjenester. Da ser de
+  IP-adressen din og hvilket kartutsnitt du ser på, men ikke hvem du er:
+</p>
+<ul>
+  <li><a href="https://osmfoundation.org/wiki/Privacy_Policy" target="_blank">OpenStreetMap</a>, som leverer kartbildene.</li>
+  <li><a href="https://www.artsdatabanken.no/" target="_blank">Artsdatabanken</a> (Artskart), når du søker etter observasjoner i kartutsnittet.</li>
+</ul>
+<p>
+  Hvis du trykker «Identifiser med Artsorakel», deles bildet via telefonens delemeny til
+  appen du selv velger.
+</p>
+
+<h2>Tillatelser appen ber om</h2>
+<ul>
+  <li><strong>Kamera:</strong> For å ta bilde av planten du registrerer.</li>
+  <li><strong>Bilder/mediebibliotek:</strong> For å velge et eksisterende bilde.</li>
+  <li><strong>Varsler:</strong> Lokale påminnelser når en favorittplante kommer i sesong. Lages på telefonen, ingen server er involvert.</li>
+  <li><strong>Posisjon (kun ved bruk):</strong> For å registrere GPS-koordinat der planten ble funnet. Selve GPS-posisjonen sendes ikke til noen server. På turkartet sendes kartutsnittet du ser på (se over).</li>
+</ul>
+
+<h2>Kontakt</h2>
+<p>
+  Spørsmål om personvern kan rettes til
+  <a href="mailto:erik.snartl@gmail.com">erik.snartl@gmail.com</a>.
+</p>
+
+</body>
+</html>
